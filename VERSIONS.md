@@ -14,3 +14,6 @@
 
 ## 1.4 (28/12/2026)
 - Fenêtre flottante : boutons de zoom et « Enregistrer » pour les PDF. Le reste est inchangé.
+
+## 1.5 (28/12/2026)
+- PDF : le zoom garde le document centré ; « Enregistrer » télécharge sans ouvrir de fenêtre.
