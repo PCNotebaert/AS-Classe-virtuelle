@@ -1,5 +1,10 @@
 # Versions
 
+## 1.6 (28/12/2026)
+- Mode de réglage des leçons, « ✎ Personnaliser » : afficher, masquer, renommer, déplacer, ajouter ou supprimer les tuiles et le contenu des fenêtres, changer les liens, avec retour arrière.
+- Les réglages sont enregistrés dans contenu.json, qui est prioritaire sur les liens écrits dans index.html.
+- Administration : accès par la clé GitHub, vérifiée auprès de GitHub, à la place du mot de passe.
+
 ## 1.1 — 28/12/2026
 - Liens : les documents OneDrive s’ouvrent dans une petite fenêtre (nouvel onglet sur téléphone), car SharePoint refuse l’affichage dans une autre page ; les vidéos et simulations restent dans la pop-up, sur ordinateur comme sur téléphone.
 
