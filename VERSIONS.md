@@ -5,3 +5,6 @@
 
 ## 1.0 — 27/12/2026
 - Première publication de la classe virtuelle Avenir Santé (biophysique).
+
+## 1.2 (28/12/2026)
+- Sur l’ordinateur de l’enseignant (clé de publication gardée, ou case cochée en administration), les documents OneDrive s’ouvrent de nouveau dans la pop-up. Pour les élèves, rien ne change.
